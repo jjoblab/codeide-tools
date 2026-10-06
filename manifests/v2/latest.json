@@ -336,12 +336,12 @@
       "requires": [
         "jdk>=17"
       ],
-      "revision": "r1",
-      "sha256": "0a551e959162c5ca8c8bbfb6663363da47575df54c1464963e6305ad07ef5680",
-      "size": 3061036,
+      "revision": "r2",
+      "sha256": "6973ad3fe06056b50e109a2cb86e48ec3d8dcffc992042f43823e962cdafbbb1",
+      "size": 3060708,
       "sources": [
         {
-          "url": "https://github.com/jjoblab/codeide-tools/releases/download/build-tools-36.0.0-r1/build-tools-36.0.0-r1-aarch64.tar.xz"
+          "url": "https://github.com/jjoblab/codeide-tools/releases/download/build-tools-36.0.0-r2/build-tools-36.0.0-r2-aarch64.tar.xz"
         }
       ],
       "verify": {
@@ -361,12 +361,12 @@
       "requires": [
         "jdk>=17"
       ],
-      "revision": "r1",
-      "sha256": "a698e51d1a030577c51937cb3f4a8a1d366f7aed17f33213434ce012f88afb11",
-      "size": 2812132,
+      "revision": "r2",
+      "sha256": "1a04f78b0bf06ab840204c56875d7c0255777e39889e3d9c82360d3b0c2ef9ab",
+      "size": 2812348,
       "sources": [
         {
-          "url": "https://github.com/jjoblab/codeide-tools/releases/download/build-tools-36.0.0-r1/build-tools-36.0.0-r1-arm.tar.xz"
+          "url": "https://github.com/jjoblab/codeide-tools/releases/download/build-tools-36.0.0-r2/build-tools-36.0.0-r2-arm.tar.xz"
         }
       ],
       "verify": {
@@ -377,7 +377,7 @@
     },
     {
       "arch": "x86_64",
-      "channel": "stable",
+      "channel": "preview",
       "critical": true,
       "id": "build-tools",
       "installPath": "build-tools/36.0.0",
@@ -386,12 +386,12 @@
       "requires": [
         "jdk>=17"
       ],
-      "revision": "r1",
-      "sha256": "f6dac5178407af1a2e742c900917983c03cc7d4bf250232ac016742e24dbfe43",
-      "size": 3133688,
+      "revision": "r2",
+      "sha256": "e2b98c9a1b19f413147abb247227cad5c22590a8b41618fc31da08c388b26f2b",
+      "size": 3134388,
       "sources": [
         {
-          "url": "https://github.com/jjoblab/codeide-tools/releases/download/build-tools-36.0.0-r1/build-tools-36.0.0-r1-x86_64.tar.xz"
+          "url": "https://github.com/jjoblab/codeide-tools/releases/download/build-tools-36.0.0-r2/build-tools-36.0.0-r2-x86_64.tar.xz"
         }
       ],
       "verify": {
@@ -724,7 +724,7 @@
       "version": "35.0.2"
     }
   ],
-  "generatedAt": "2026-10-06T09:12:00Z",
+  "generatedAt": "2026-10-06T10:15:16Z",
   "profiles": {
     "agp9": {
       "components": [
